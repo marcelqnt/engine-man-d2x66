@@ -1,0 +1,15 @@
+[package]
+name = "engine-man-d2x66"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[patch.crates-io]
+lotus-extra = { path = "../../lotus-extra" }
+
+[dependencies]
+lotus-extra = "0.2"
+lotus-script = "*"
+lotus-shared = "*"
